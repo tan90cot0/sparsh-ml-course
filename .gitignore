@@ -1,0 +1,30 @@
+# Downloaded datasets (auto-fetched by torchvision on first run)
+data/MNIST/
+data/cifar-10-batches-py/
+data/cifar-10-python.tar.gz
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
